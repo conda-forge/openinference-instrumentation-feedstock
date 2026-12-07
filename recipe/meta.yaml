@@ -1,5 +1,5 @@
 {% set name = "openinference-instrumentation" %}
-{% set version = "0.1.66" %}
+{% set version = "0.1.84" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/openinference_instrumentation-{{ version }}.tar.gz
-  sha256: e0b01776fd5b1699ce720f6241bd8bc77286c0a7aa7a19f8f13ddd6ffe725c07
+  sha256: 427f82a5b59702d684786dca0f24e4fd7baf6d273b4f18d7991dfa921bc77890
 
 build:
   noarch: python
@@ -20,12 +20,12 @@ requirements:
     - hatchling
     - pip
   run:
-    - python >={{ python_min }},<3.15
+    - python >={{ python_min }},<3.16
     - opentelemetry-api
     - opentelemetry-sdk
-    - openinference-semantic-conventions
+    - openinference-semantic-conventions >=0.1.46
     - typing-extensions
-    - wrapt >=1.14.0,<2
+    - wrapt >=1.14.0,<3
 
 test:
   imports:
