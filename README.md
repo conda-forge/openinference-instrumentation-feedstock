@@ -191,6 +191,7 @@ Feedstock Maintainers
 * [@anticorrelator](https://github.com/anticorrelator/)
 * [@axiomofjoy](https://github.com/axiomofjoy/)
 * [@caroger](https://github.com/caroger/)
+* [@jsmolic](https://github.com/jsmolic/)
 * [@michaelschiff](https://github.com/michaelschiff/)
 * [@mikeldking](https://github.com/mikeldking/)
 
