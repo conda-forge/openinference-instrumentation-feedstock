@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: openinference-instrumentation
-  version: "0.1.84"
+  version: "0.1.85"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/openinference_instrumentation-${{ version }}.tar.gz
-  sha256: 427f82a5b59702d684786dca0f24e4fd7baf6d273b4f18d7991dfa921bc77890
+  sha256: a46822316dfa583710511bc2d29416995632b73cf54cc6fe4b852b51207f4480
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
